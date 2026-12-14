@@ -1,6 +1,6 @@
 {
-  "consecutive_failures": 1,
-  "last_error": "ClientError: CAA preflight did not return account access and attestation data",
-  "last_failure_at": "2026-12-14T05:43:31.055525+00:00",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_failure_at": null,
   "notified_at": null
 }
